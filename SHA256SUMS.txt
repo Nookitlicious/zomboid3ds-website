@@ -1,0 +1,5 @@
+10a57eb2173653b21fa5f7f2bba525cb5a0662fb8c6a77702fdf9a0d8cb03fea  Zomboid3DS-Alpha1-Installer-Beta1.0.exe
+a0839fe3df5dfd3268a035968f25c018fc0f56b0c86d88079d297a51cc817814  Zomboid3DS-Alpha1-Installer-Beta1.0-Linux.run
+6f0e4ea8b179243697f1b5228b127998762d27d6726ea086ec886b4947b3138f  Zomboid3DS-Alpha1-Installer-Beta1.0-macOS-Apple-Silicon.tar.gz
+6eb5b58a251a701c1a68ab04a33aed6a82898ddbca87bede57c56780ee82859c  Zomboid3DS-Alpha1-Installer-Beta1.0-macOS-Intel.tar.gz
+939bdb2cde21bc4b6f3091eac84dce3bbc8a75586feab8fbbb6cc573feb043cb  Project-Zomboid-Expansion5.0-Alpha1.cia
